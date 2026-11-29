@@ -2,5 +2,7 @@
   "code": "tds-6c2a96399e",
   "orders": 14,
   "revenue": 3436,
-  "top_item": "juice"
+  "top_item": "juice",
+  "version": 2,
+  "currency": "INR"
 }
